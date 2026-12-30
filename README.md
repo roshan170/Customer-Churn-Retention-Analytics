@@ -1,9 +1,6 @@
 # 📊 Customer Churn & Retention Analytics
 
 ### Turning Customer Data into Business Insights with Python & MySQL
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-Data%20Analysis-blue?logo=python](https://img.shields.io/badge/Python-Data%20Analysis-blue?logo=python)" />   \<img src="[https://img.shields.io/badge/MySQL-Database-orange?logo=mysql](https://img.shields.io/badge/MySQL-Database-orange?logo=mysql)" />   \<img src="[https://img.shields.io/badge/Pandas-Data%20Cleaning-150458?logo=pandas](https://img.shields.io/badge/Pandas-Data%20Cleaning-150458?logo=pandas)" />   \<img src="[https://img.shields.io/badge/Status-Completed-success](https://img.shields.io/badge/Status-Completed-success)" /> \</p>
-
 ---
 
 ## 🚀 Project Overview
